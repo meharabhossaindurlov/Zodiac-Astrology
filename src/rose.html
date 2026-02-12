@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Happy Rose Day 🌹</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #ffe6f0;
+        font-family: cursive;
+      }
+      .bouquet {
+        display: flex;
+        gap: 20px;
+      }
+      .rose {
+        width: 60px;
+        height: 60px;
+        background: red;
+        border-radius: 50%;
+        position: relative;
+        animation: bloom 2s ease-in-out forwards;
+      }
+      .rose::before {
+        content: "";
+        position: absolute;
+        bottom: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 6px;
+        height: 40px;
+        background: green;
+      }
+      @keyframes bloom {
+        from {
+          transform: scale(0.5);
+          opacity: 0.5;
+        }
+        to {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+      .message {
+        position: absolute;
+        bottom: 20px;
+        font-size: 20px;
+        color: #b30047;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bouquet">
+      <div class="rose"></div>
+      <div class="rose"></div>
+      <div class="rose"></div>
+    </div>
+    <div class="message">Happy Rose Day, my bouquet is for you 🌹</div>
+  </body>
+</html>

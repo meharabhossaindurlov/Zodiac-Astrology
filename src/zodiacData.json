@@ -1,0 +1,223 @@
+{
+  "zodiacSigns": [
+    {
+      "name": "Aries",
+      "dateRange": "March 21 - April 19",
+      "startMonth": 3,
+      "startDay": 21,
+      "endMonth": 4,
+      "endDay": 19,
+      "element": "🔥",
+      "traits": [
+        "Courageous 💪",
+        "Determined 🎯",
+        "Confident 😎",
+        "Enthusiastic ✨",
+        "Optimistic 🌈"
+      ],
+      "lifeAdvice": ["Embrace new challenges 💥", "Think before you act 🧠"]
+    },
+    {
+      "name": "Taurus",
+      "dateRange": "April 20 - May 20",
+      "startMonth": 4,
+      "startDay": 20,
+      "endMonth": 5,
+      "endDay": 20,
+      "element": "🌍",
+      "traits": [
+        "Reliable 🛡️",
+        "Patient ⏳",
+        "Practical 🏡",
+        "Devoted ❤️",
+        "Responsible 📝"
+      ],
+      "lifeAdvice": [
+        "Stay grounded 🌿",
+        "Your perseverance leads to success 🏆"
+      ]
+    },
+    {
+      "name": "Gemini",
+      "dateRange": "May 21 - June 20",
+      "startMonth": 5,
+      "startDay": 21,
+      "endMonth": 6,
+      "endDay": 20,
+      "element": "💨",
+      "traits": [
+        "Adaptable 🔄",
+        "Outgoing 😁",
+        "Intelligent 🧠",
+        "Curious 🔍",
+        "Witty 🤹‍♂️"
+      ],
+      "lifeAdvice": ["Embrace curiosity 🌟", "Deepen your connections 💞"]
+    },
+    {
+      "name": "Cancer",
+      "dateRange": "June 21 - July 22",
+      "startMonth": 6,
+      "startDay": 21,
+      "endMonth": 7,
+      "endDay": 22,
+      "element": "💧",
+      "traits": [
+        "Tenacious 🦀",
+        "Highly Imaginative 🌌",
+        "Loyal 🤗",
+        "Emotional 😢",
+        "Sympathetic 💖"
+      ],
+      "lifeAdvice": [
+        "Trust intuition 🔮",
+        "Nurture relationships 🌺",
+        "Set healthy boundaries 🚧"
+      ]
+    },
+    {
+      "name": "Leo",
+      "dateRange": "July 23 - August 22",
+      "startMonth": 7,
+      "startDay": 23,
+      "endMonth": 8,
+      "endDay": 22,
+      "element": "🔥",
+      "traits": [
+        "Creative 🎨",
+        "Passionate ❤️‍🔥",
+        "Generous 🎁",
+        "Warm-hearted 💛",
+        "Cheerful 😄"
+      ],
+      "lifeAdvice": [
+        "Shine brightly ✨",
+        "Lead with kindness 🌞",
+        "Listen to others 👂"
+      ]
+    },
+    {
+      "name": "Virgo",
+      "dateRange": "August 23 - September 22",
+      "startMonth": 8,
+      "startDay": 23,
+      "endMonth": 9,
+      "endDay": 22,
+      "element": "🌍",
+      "traits": [
+        "Loyal 🤝",
+        "Analytical 🧐",
+        "Kind 😊",
+        "Hardworking 💼",
+        "Practical 🏠"
+      ],
+      "lifeAdvice": ["Focus on strengths 💪", "Relax and enjoy life 🌸"]
+    },
+    {
+      "name": "Libra",
+      "dateRange": "September 23 - October 22",
+      "startMonth": 9,
+      "startDay": 23,
+      "endMonth": 10,
+      "endDay": 22,
+      "element": "💨",
+      "traits": [
+        "Cooperative 🤝",
+        "Diplomatic 🎩",
+        "Gracious 🌹",
+        "Fair-minded ⚖️",
+        "Social 🥳"
+      ],
+      "lifeAdvice": ["Strive for balance ⚖️", "Assert your needs 💬"]
+    },
+    {
+      "name": "Scorpio",
+      "dateRange": "October 23 - November 21",
+      "startMonth": 10,
+      "startDay": 23,
+      "endMonth": 11,
+      "endDay": 21,
+      "element": "💧",
+      "traits": [
+        "Resourceful 🛠️",
+        "Brave 🦁",
+        "Passionate ❤️‍🔥",
+        "Stubborn 🐍",
+        "A True Friend 🤗"
+      ],
+      "lifeAdvice": [
+        "Embrace intensity 🔥",
+        "Practice forgiveness ✨",
+        "Let go of grudges 🕊️"
+      ]
+    },
+    {
+      "name": "Sagittarius",
+      "dateRange": "November 22 - December 21",
+      "startMonth": 11,
+      "startDay": 22,
+      "endMonth": 12,
+      "endDay": 21,
+      "element": "🔥",
+      "traits": [
+        "Generous 🎁",
+        "Idealistic 🌈",
+        "Great Sense of Humor 😆",
+        "Adventurous 🏹",
+        "Optimistic 🌞"
+      ],
+      "lifeAdvice": ["Seek new experiences 🌍", "Stay grounded 🌳"]
+    },
+    {
+      "name": "Capricorn",
+      "dateRange": "December 22 - January 19",
+      "startMonth": 12,
+      "startDay": 22,
+      "endMonth": 1,
+      "endDay": 19,
+      "element": "🌍",
+      "traits": [
+        "Responsible 📝",
+        "Disciplined 💼",
+        "Self-control 🧘‍♂️",
+        "Good manager 📊",
+        "Ambitious 🚀"
+      ],
+      "lifeAdvice": ["Stay focused on goals 🎯", "Enjoy the journey 🌸"]
+    },
+    {
+      "name": "Aquarius",
+      "dateRange": "January 20 - February 18",
+      "startMonth": 1,
+      "startDay": 20,
+      "endMonth": 2,
+      "endDay": 18,
+      "element": "💨",
+      "traits": [
+        "Friendly 😄",
+        "Humanitarian 🌏",
+        "Honest 🤝",
+        "Objective 🎯",
+        "Intelligent 🧠"
+      ],
+      "lifeAdvice": ["Embrace uniqueness 🌟", "Stay connected 🤗"]
+    },
+    {
+      "name": "Pisces",
+      "dateRange": "February 19 - March 20",
+      "startMonth": 2,
+      "startDay": 19,
+      "endMonth": 3,
+      "endDay": 20,
+      "element": "💧",
+      "traits": [
+        "Compassionate 💖",
+        "Artistic 🎨",
+        "Intuitive 🔮",
+        "Gentle 🌸",
+        "Wise 🦉"
+      ],
+      "lifeAdvice": ["Trust intuition 🌊", "Stay grounded 🌿"]
+    }
+  ]
+}

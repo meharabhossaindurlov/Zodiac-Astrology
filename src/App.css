@@ -1,0 +1,209 @@
+/* Root and body */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  background-color: black;
+  color: white;
+  padding-top: 200px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Input box */
+.inputbox {
+  background-color: #000000;
+  padding: 60px;
+  border-radius: 10px;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.inputbox h1 {
+  font-size: 46px;
+  margin-bottom: 20px;
+  color: #fffdff;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.inputbox input {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #1f151c;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 10px 0;
+  width: 80%;
+  box-sizing: border-box;
+}
+
+.inputbox input::placeholder {
+  color: #736c71;
+}
+
+/* Guide container */
+.guide-container {
+  text-align: center;
+  margin-top: 30px;
+  padding: 40px;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+  position: relative;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Zodiac sign title */
+.zodiac-sign-title {
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  font-size: clamp(38px, 6vw, 60px);
+  margin: 20px 10px;
+  color: #fffdff;
+  padding: 8px 16px;
+  border: 6px solid #1d031e;
+  border-radius: 8px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  line-height: 1.1;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.zodiac-sign-title:hover {
+  border-color: #737273;
+  transition: border-color 0.3s ease-in-out, background-color 0.3s ease, padding 0.3s ease;
+  background-color: #3e0340;
+  padding: 10px 18px;
+}
+
+/* Headings */
+.guide-container h2 {
+  font-size: 38px;
+  margin-bottom: 8px;
+  color: #fffdff;
+}
+
+/* Date range */
+.date-range {
+  font-size: 22px;
+  color: #ffffff;
+}
+
+/* Traits box */
+.traits-box {
+  background-color: #1d031e;
+  padding: 40px;
+  border-radius: 10px;
+  margin-top: 20px;
+  position: relative;
+}
+
+.traits-box:hover {
+  box-shadow: 0 0 10px #ff00ff;
+  transition: box-shadow 0.3s ease-in-out, background-color 0.3s ease;
+  background-color: #1f151c;
+  font-size: 22px;
+}
+
+/* Advice box */
+.advice-box {
+  background-color: #1d031e;
+  padding: 24px;
+  border-radius: 10px;
+  margin-top: 16px;
+  color: #fff;
+}
+
+/* List items animation */
+.uili {
+  list-style: none;
+  padding: 10px;
+  align-items: center;
+}
+
+.uili li {
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: slideIn 0.5s forwards;
+}
+
+.uili li:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.uili li:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.uili li:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+.uili li:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+.uili li:nth-child(5) {
+  animation-delay: 1s;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Button */
+.get-another-guide-btn {
+  margin-top: 30px;
+  padding: 20px;
+  border: #3e0340 2px solid;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.get-another-guide-btn:hover {
+  color: #fff;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  box-shadow: 0 0 10px #ff6a00, 0 0 20px #ee0979;
+  transform: scale(1.05);
+}
+
+.get-another-guide-btn:active {
+  background-color: #3f0606;
+  color: #ffffff;
+}
+
+/* Root hover effects */
+.guide-container:hover {
+  box-shadow: 0 0 10px #ff00ff;
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.guide-container h2:hover {
+  color: #ff00ff;
+}
